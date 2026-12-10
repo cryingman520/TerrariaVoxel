@@ -1,0 +1,1 @@
+TerrariaVoxel 0.3.0`n`nAdds a mobile-controlled voxel avatar with basic AABB collision, gravity, jump, camera look drag, and first/third-person camera switching.

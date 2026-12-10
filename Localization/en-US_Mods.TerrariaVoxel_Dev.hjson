@@ -1,0 +1,5 @@
+Keybinds: {
+	ToggleVoxelPreview.DisplayName: Toggle Voxel Mode
+	ToggleVoxelCamera.DisplayName: Change Perspective
+	VoxelInventory.DisplayName: Voxel Inventory
+}

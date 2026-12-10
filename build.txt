@@ -1,0 +1,4 @@
+displayName = TerrariaVoxel Dev
+author = Local Project
+version = 0.7.7
+description = Experimental 3D voxel engine prototype hosted inside tModLoader.
